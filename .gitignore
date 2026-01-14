@@ -22,8 +22,8 @@
  
 .venv
 venv/
-.vscode
 *.webm
 **/__pycache__
-.env
 key
+config.bat
+node_modules
